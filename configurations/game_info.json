@@ -1,0 +1,20 @@
+{
+ "id": "human-life-simulator",
+ "title": "Human Life Simulator",
+ "slug": "human-life-simulator",
+ "order": 2,
+ "tagline": "Live one whole life, one choice at a time.",
+ "category": "Progression Universe",
+ "tags": [
+  "Simulation",
+  "Cozy"
+ ],
+ "version": "0.0.0",
+ "status": "planned",
+ "android_package": "com.baniantree.humanlifesimulator",
+ "platforms": [],
+ "languages": [
+  "en"
+ ],
+ "accessibility": []
+}
