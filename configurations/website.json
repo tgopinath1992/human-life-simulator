@@ -18,22 +18,22 @@
   "screenshots": [
     {
       "src": "/games/human-life-simulator/screen-desktop.jpg",
-      "alt": "A family home at sunset, with the plan for the next two years",
+      "alt": "A small bear in a garden with pink trees, a red house and a school",
       "kind": "desktop"
     },
     {
       "src": "/games/human-life-simulator/screen-desktop-2.jpg",
-      "alt": "A garden at dusk in later life, with the album of memories",
+      "alt": "An old bear with family and friends in the same garden",
       "kind": "desktop"
     },
     {
       "src": "/games/human-life-simulator/screen-phone.jpg",
-      "alt": "A family home at sunset, with the plan for the next two years, on a phone",
+      "alt": "A small bear in a garden with pink trees, a red house and a school, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/human-life-simulator/screen-phone-2.jpg",
-      "alt": "A garden at dusk in later life, with the album of memories, on a phone",
+      "alt": "An old bear with family and friends in the same garden, on a phone",
       "kind": "phone"
     }
   ],
@@ -42,7 +42,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/human-life-simulator",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -62,9 +62,10 @@
     "Desktop"
   ],
   "features": [
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
+    "A garden that changes with the seasons and with your age",
     "75 short stories, many opened by earlier choices",
     "Six parts of life to balance, with no money and no score",
-    "Four hand-made scenes, from childhood garden to evening bench",
     "An album of every memory",
     "Heirlooms that help the next generation",
     "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
@@ -82,6 +83,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "Your life now happens in a real 3D garden. The hero grows up, family and friends come and go, the trees follow the seasons, and everything you gather finds its place.",
     "The years can pass by themselves while every decision stays yours. New: endless small goals, falling petals and leaves, a sun that crosses the sky, and a surprise to catch.",
     "First playable version, small on purpose."
   ],

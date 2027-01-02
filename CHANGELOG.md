@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0 - 2027-01-02
+Your life now happens in a real 3D garden. The hero grows up, family and friends come and go, the trees follow the seasons, and everything you gather finds its place.
+
 ## 0.2.0 - 2027-01-02
 The years can pass by themselves while every decision stays yours. New: endless small goals, falling petals and leaves, a sun that crosses the sky, and a surprise to catch.
 

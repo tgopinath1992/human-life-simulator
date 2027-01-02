@@ -59,5 +59,5 @@ def brand(cx, cy, side, wide, splash):
 
 names = ["home", "book", "bag", "apple", "mugs", "kite", "hourglass", "guitar", "football", "telescope", "puppy", "rings", "cradle", "key", "plant", "album"]
 for im, n in zip(cells("life-sheet.webp", 4, 4, 288), names): save(im, f"icons/{n}.webp")
-for n in ["childhood", "youth", "adult", "elder"]: scene(f"life-{n}.webp", f"scenes/{n}.webp")
+# The painted places stay in documentation/originals: the game shows a 3D scene instead.
 brand(.53, .5, 1, 1, "icons/home.webp")

@@ -56,6 +56,10 @@ func build() -> void:
 func _make_stage() -> Control:
 	view = LifeStage.new()
 	view.game = game
+	view.font = heading
+	view.greeted.connect(func() -> void:
+		BT.audio.play("tap", 1.4, 0.6)
+		BT.haptics.pulse(8))
 	return view
 
 func _worth() -> float:
