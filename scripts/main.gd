@@ -78,28 +78,6 @@ func _lowest() -> String:
 			low = a
 	return low
 
-var _rest := 0.0
-
-## Plans the time and lets the years pass. Every decision in a story stays with the player.
-func _auto() -> void:
-	if is_busy() or game.over or game.event != "":
-		_rest = 0.0
-		return
-	if game.time_left() > 0:
-		var best := ""
-		for a in game.cfg.areas:
-			if game.is_open(a) and (best == "" or float(game.areas[a]) + 9.0 * float(game.plan.get(a, 0)) < float(game.areas[best]) + 9.0 * float(game.plan.get(best, 0))):
-				best = a
-		if best != "":
-			var left := game.time_left()
-			_move(best, true)
-			if game.time_left() < left:
-				return
-	_rest += 0.35
-	if _rest > 3.0:
-		_rest = 0.0
-		_live()
-
 func _make_hud() -> void:
 	_panel = dark_panel()
 	hud.add_child(_panel)

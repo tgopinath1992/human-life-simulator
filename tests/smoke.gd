@@ -17,10 +17,12 @@ func _ready() -> void:
 	main._show_end()
 	main._ask_heirloom()
 	main.close_popup()
-	# The autopilot, a surprise, goals, and the speed.
+	# Played by hand for a while, a surprise, goals, and the speed.
 	main._queue.clear()
 	main.close_popup()
 	for i in 500:
+		if i % 4 == 0:
+			play(main)
 		main._process(0.1)
 		main.view._process(0.1)
 		main.air._process(0.1)
@@ -42,7 +44,6 @@ func _ready() -> void:
 	main._update_strip()
 	main.set_speed(4)
 	main.set_speed(1)
-	main.auto = false
 	BT.settings.set_value("reduced_motion", true)
 	await get_tree().process_frame
 	await get_tree().process_frame
@@ -64,3 +65,10 @@ func _ready() -> void:
 	ok = ok and main.list.get_child_count() > 4
 	print("SMOKE ", "ok" if ok else "FAILED")
 	get_tree().quit(0 if ok else 1)
+
+## A steady player: one small step at a time, only things a player can do.
+func play(main: BTShell) -> void:
+	for a in main.game.cfg.areas:
+		main._move(a, true)
+	if main.goals.is_done():
+		main.take_goal()
