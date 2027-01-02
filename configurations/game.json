@@ -1,0 +1,2135 @@
+{
+ "areas": [
+  "family",
+  "learning",
+  "work",
+  "health",
+  "friends",
+  "joy"
+ ],
+ "turn_years": 2,
+ "start_age": 4,
+ "work_age": 14,
+ "start": 30,
+ "decay": 4.6,
+ "gain": 9.0,
+ "stages": [
+  {
+   "id": "childhood",
+   "from": 0,
+   "time": 3
+  },
+  {
+   "id": "youth",
+   "from": 13,
+   "time": 4
+  },
+  {
+   "id": "adult",
+   "from": 25,
+   "time": 5
+  },
+  {
+   "id": "elder",
+   "from": 60,
+   "time": 4
+  }
+ ],
+ "things": {
+  "pet": "puppy",
+  "music": "guitar",
+  "sport": "football",
+  "science": "telescope",
+  "partner": "rings",
+  "child": "cradle",
+  "house": "home",
+  "shop": "key",
+  "garden": "plant"
+ },
+ "heirlooms": {
+  "family": "album",
+  "learning": "book",
+  "work": "bag",
+  "health": "apple",
+  "friends": "mugs",
+  "joy": "kite"
+ },
+ "events": [
+  {
+   "id": "first_day",
+   "art": "book",
+   "lo": 4,
+   "hi": 7,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 8,
+      "joy": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 8,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "puppy",
+   "art": "puppy",
+   "lo": 5,
+   "hi": 16,
+   "needs": [],
+   "no": [
+    "pet"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 9,
+      "health": 3,
+      "family": -2
+     },
+     "flag": "pet"
+    },
+    {
+     "fx": {
+      "friends": 7,
+      "family": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "kite",
+   "art": "kite",
+   "lo": 5,
+   "hi": 12,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 9,
+      "health": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "joy": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "guitar",
+   "art": "guitar",
+   "lo": 6,
+   "hi": 18,
+   "needs": [],
+   "no": [
+    "music"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "family": 5
+     },
+     "flag": "music"
+    },
+    {
+     "fx": {
+      "family": 8
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "stars",
+   "art": "telescope",
+   "lo": 7,
+   "hi": 16,
+   "needs": [],
+   "no": [
+    "science"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 9,
+      "joy": 3
+     },
+     "flag": "science"
+    },
+    {
+     "fx": {
+      "family": 8,
+      "joy": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "football",
+   "art": "football",
+   "lo": 6,
+   "hi": 18,
+   "needs": [],
+   "no": [
+    "sport"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 9,
+      "friends": 5
+     },
+     "flag": "sport"
+    },
+    {
+     "fx": {
+      "friends": 5,
+      "learning": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "lie",
+   "art": "album",
+   "lo": 7,
+   "hi": 13,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 8,
+      "joy": -1
+     },
+     "flag": "honest"
+    },
+    {
+     "fx": {
+      "family": -4,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "garden_seed",
+   "art": "plant",
+   "lo": 5,
+   "hi": 14,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 4,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "new_kid",
+   "art": "mugs",
+   "lo": 7,
+   "hi": 15,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 9,
+      "joy": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 4,
+      "learning": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "art": "book",
+   "lo": 8,
+   "hi": 16,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 10,
+      "joy": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 6,
+      "learning": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "fever",
+   "art": "apple",
+   "lo": 4,
+   "hi": 14,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 5,
+      "family": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 6,
+      "health": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "moving",
+   "art": "home",
+   "lo": 8,
+   "hi": 17,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 6,
+      "family": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 6,
+      "health": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "exam",
+   "art": "book",
+   "lo": 14,
+   "hi": 18,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 11,
+      "health": -3,
+      "joy": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 6,
+      "health": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "band",
+   "art": "guitar",
+   "lo": 14,
+   "hi": 26,
+   "needs": [
+    "music"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 10,
+      "friends": 7,
+      "learning": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 7,
+      "learning": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "final",
+   "art": "football",
+   "lo": 14,
+   "hi": 28,
+   "needs": [
+    "sport"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 5,
+      "joy": 8
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 10,
+      "joy": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "science_fair",
+   "art": "telescope",
+   "lo": 13,
+   "hi": 20,
+   "needs": [
+    "science"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 8,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 10,
+      "friends": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "first_job",
+   "art": "bag",
+   "lo": 15,
+   "hi": 22,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "work": 9,
+      "learning": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 6,
+      "joy": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "college",
+   "art": "bag",
+   "lo": 17,
+   "hi": 21,
+   "needs": [],
+   "no": [
+    "studied",
+    "trade"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 12,
+      "family": -4
+     },
+     "flag": "studied"
+    },
+    {
+     "fx": {
+      "work": 10,
+      "learning": 4
+     },
+     "flag": "trade"
+    },
+    {
+     "fx": {
+      "work": 7,
+      "family": 6
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "crush",
+   "art": "mugs",
+   "lo": 15,
+   "hi": 24,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "friends": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 5,
+      "learning": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "trip",
+   "art": "key",
+   "lo": 17,
+   "hi": 30,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 10,
+      "joy": 7,
+      "work": -3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 7,
+      "learning": 6
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "mentor",
+   "art": "telescope",
+   "lo": 16,
+   "hi": 32,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {
+    "learning": 35
+   },
+   "choices": [
+    {
+     "fx": {
+      "learning": 11,
+      "work": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 6,
+      "friends": 7
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "night_run",
+   "art": "apple",
+   "lo": 16,
+   "hi": 40,
+   "needs": [],
+   "no": [],
+   "low": {
+    "health": 40
+   },
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 11,
+      "joy": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "health": 8,
+      "family": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "lonely",
+   "art": "mugs",
+   "lo": 16,
+   "hi": 80,
+   "needs": [],
+   "no": [],
+   "low": {
+    "friends": 30
+   },
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 12,
+      "joy": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 8,
+      "learning": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "apology",
+   "art": "mugs",
+   "lo": 16,
+   "hi": 45,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 10
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 3,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "art": "rings",
+   "lo": 21,
+   "hi": 48,
+   "needs": [],
+   "no": [
+    "partner"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 12,
+      "joy": 6
+     },
+     "flag": "partner"
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "child",
+   "art": "cradle",
+   "lo": 24,
+   "hi": 46,
+   "needs": [],
+   "no": [
+    "child"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 14,
+      "joy": 5,
+      "health": -4,
+      "work": -3
+     },
+     "flag": "child"
+    },
+    {
+     "fx": {
+      "family": 6,
+      "joy": 6,
+      "friends": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "house",
+   "art": "home",
+   "lo": 25,
+   "hi": 55,
+   "needs": [],
+   "no": [
+    "house"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 8,
+      "joy": 4,
+      "work": -3
+     },
+     "flag": "house"
+    },
+    {
+     "fx": {
+      "joy": 7,
+      "friends": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "promotion",
+   "art": "bag",
+   "lo": 26,
+   "hi": 55,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {
+    "work": 35
+   },
+   "choices": [
+    {
+     "fx": {
+      "work": 12,
+      "family": -3,
+      "health": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 6,
+      "family": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "art": "key",
+   "lo": 26,
+   "hi": 55,
+   "needs": [],
+   "no": [
+    "shop"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "work": 10,
+      "joy": 6,
+      "health": -3
+     },
+     "flag": "shop"
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "work": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "late_nights",
+   "art": "hourglass",
+   "lo": 25,
+   "hi": 58,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {
+    "work": 45
+   },
+   "choices": [
+    {
+     "fx": {
+      "family": 7,
+      "health": 6,
+      "work": -4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "work": 10,
+      "health": -5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "bedtime",
+   "art": "book",
+   "lo": 26,
+   "hi": 48,
+   "needs": [
+    "child"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 10,
+      "joy": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "joy": 7
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "school_play",
+   "art": "kite",
+   "lo": 30,
+   "hi": 52,
+   "needs": [
+    "child"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 10,
+      "work": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "joy": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "dog_walk",
+   "art": "puppy",
+   "lo": 18,
+   "hi": 60,
+   "needs": [
+    "pet"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 8,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 8,
+      "health": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "art": "plant",
+   "lo": 24,
+   "hi": 75,
+   "needs": [],
+   "no": [
+    "garden"
+   ],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "health": 5
+     },
+     "flag": "garden"
+    },
+    {
+     "fx": {
+      "friends": 10,
+      "health": 3
+     },
+     "flag": "garden"
+    }
+   ]
+  },
+  {
+   "id": "song_again",
+   "art": "guitar",
+   "lo": 28,
+   "hi": 70,
+   "needs": [
+    "music"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 10
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 6,
+      "family": 6
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "help_parent",
+   "art": "apple",
+   "lo": 34,
+   "hi": 62,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 11,
+      "work": -3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 8,
+      "joy": 3,
+      "work": -2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "storm",
+   "art": "home",
+   "lo": 26,
+   "hi": 70,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 11,
+      "family": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "health": 5,
+      "friends": 7
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "class",
+   "art": "telescope",
+   "lo": 35,
+   "hi": 70,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "work": 5,
+      "learning": 4,
+      "friends": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 6,
+      "joy": 7
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "check_up",
+   "art": "apple",
+   "lo": 38,
+   "hi": 72,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 13,
+      "joy": -1
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "health": 5,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "reunion",
+   "art": "mugs",
+   "lo": 35,
+   "hi": 68,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 11,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "family": 4,
+      "health": -1
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "teach_ride",
+   "art": "kite",
+   "lo": 28,
+   "hi": 54,
+   "needs": [
+    "child"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 9,
+      "health": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 6,
+      "joy": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "old_dog",
+   "art": "puppy",
+   "lo": 40,
+   "hi": 78,
+   "needs": [
+    "pet"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 5,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 7
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "rest",
+   "art": "hourglass",
+   "lo": 30,
+   "hi": 70,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 9,
+      "health": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 7,
+      "learning": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "retire",
+   "art": "bag",
+   "lo": 58,
+   "hi": 66,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "health": 6,
+      "work": -6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "work": 5,
+      "friends": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "grandchild",
+   "art": "cradle",
+   "lo": 54,
+   "hi": 80,
+   "needs": [
+    "child"
+   ],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 12,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 8,
+      "health": 3,
+      "joy": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "art": "album",
+   "lo": 60,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "family": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 10
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "recipe",
+   "art": "mugs",
+   "lo": 58,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 8,
+      "learning": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "friends": 5,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "morning_group",
+   "art": "football",
+   "lo": 58,
+   "hi": 88,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 10,
+      "friends": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "new_thing",
+   "art": "telescope",
+   "lo": 62,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 9,
+      "learning": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 9,
+      "family": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "art": "key",
+   "lo": 64,
+   "hi": 92,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "learning": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "bench",
+   "art": "plant",
+   "lo": 68,
+   "hi": 95,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 9,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 8,
+      "health": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "album_page",
+   "art": "album",
+   "lo": 66,
+   "hi": 95,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 10,
+      "friends": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 9
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "rain_walk",
+   "art": "apple",
+   "lo": 18,
+   "hi": 70,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "health": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "wedding",
+   "art": "mugs",
+   "lo": 20,
+   "hi": 60,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 10,
+      "joy": 3,
+      "work": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 6,
+      "learning": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "bad_boss",
+   "art": "bag",
+   "lo": 22,
+   "hi": 58,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {
+    "work": 20
+   },
+   "choices": [
+    {
+     "fx": {
+      "work": 7,
+      "friends": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "work": 5,
+      "learning": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "language",
+   "art": "book",
+   "lo": 20,
+   "hi": 72,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 10,
+      "friends": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 8,
+      "learning": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "family_photo",
+   "art": "album",
+   "lo": 24,
+   "hi": 70,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 10,
+      "health": -1
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "learning": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "volunteer",
+   "art": "apple",
+   "lo": 22,
+   "hi": 76,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "work": 4,
+      "friends": 6
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "broken_arm",
+   "art": "apple",
+   "lo": 18,
+   "hi": 66,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 8,
+      "health": -2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 7,
+      "health": -2,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "night_sky",
+   "art": "telescope",
+   "lo": 26,
+   "hi": 80,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 8,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 9
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "mango",
+   "art": "plant",
+   "lo": 22,
+   "hi": 85,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 9,
+      "joy": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 8,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "art": "mugs",
+   "lo": 28,
+   "hi": 82,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 7,
+      "health": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 4,
+      "joy": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "old_teacher",
+   "art": "book",
+   "lo": 24,
+   "hi": 58,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 6,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "learning": 9
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "marathon",
+   "art": "football",
+   "lo": 24,
+   "hi": 62,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 11,
+      "joy": 2
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 5
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "art": "kite",
+   "lo": 6,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "health": 6,
+      "joy": 7
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 7,
+      "family": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "lost_wallet",
+   "art": "key",
+   "lo": 16,
+   "hi": 84,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 6,
+      "joy": 4
+     },
+     "flag": "honest"
+    },
+    {
+     "fx": {
+      "joy": 4,
+      "learning": 1
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "power_cut",
+   "art": "hourglass",
+   "lo": 22,
+   "hi": 88,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 8,
+      "joy": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 8,
+      "joy": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "museum",
+   "art": "telescope",
+   "lo": 12,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 9
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 8
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "train_friend",
+   "art": "mugs",
+   "lo": 26,
+   "hi": 88,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 8,
+      "joy": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 6,
+      "family": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "repair",
+   "art": "key",
+   "lo": 28,
+   "hi": 90,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "learning": 5,
+      "joy": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 7,
+      "learning": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "birthday",
+   "art": "home",
+   "lo": 30,
+   "hi": 92,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 7,
+      "family": 6
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 9,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "choir",
+   "art": "guitar",
+   "lo": 36,
+   "hi": 92,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 8,
+      "friends": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 7,
+      "learning": 2
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "song_taught",
+   "art": "guitar",
+   "lo": 60,
+   "hi": 95,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 10
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "family": 5,
+      "friends": 6
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "slow_morning",
+   "art": "mugs",
+   "lo": 66,
+   "hi": 95,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "family": 7,
+      "joy": 4
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "health": 7,
+      "joy": 3
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "garden_gift",
+   "art": "plant",
+   "lo": 64,
+   "hi": 95,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "friends": 7,
+      "joy": 5
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "joy": 6,
+      "health": 4
+     },
+     "flag": ""
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "art": "hourglass",
+   "lo": 4,
+   "hi": 99,
+   "needs": [],
+   "no": [],
+   "low": {},
+   "high": {},
+   "choices": [
+    {
+     "fx": {
+      "joy": 4,
+      "health": 3
+     },
+     "flag": ""
+    },
+    {
+     "fx": {
+      "friends": 4,
+      "family": 3
+     },
+     "flag": ""
+    }
+   ]
+  }
+ ],
+ "achievements": [
+  {
+   "id": "life",
+   "stat": "lives",
+   "goal": 1
+  },
+  {
+   "id": "three",
+   "stat": "lives",
+   "goal": 3
+  },
+  {
+   "id": "ninety",
+   "stat": "age",
+   "goal": 90
+  },
+  {
+   "id": "balance",
+   "stat": "balance",
+   "goal": 1
+  },
+  {
+   "id": "stories",
+   "stat": "seen",
+   "goal": 60
+  },
+  {
+   "id": "heirlooms",
+   "stat": "heirlooms",
+   "goal": 6
+  }
+ ]
+}

@@ -4,6 +4,31 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Human Life Simulator: a magical old tree whose trunk winds like a path through four seasons of one life. Along the glowing path sit objects that tell a life story: a wooden cradle and toy blocks at the spring roots, a school bag and bicycle, a cosy lit house in summer leaves, a desk with a telescope, a garden bench with a knitted blanket under autumn leaves and soft first snow. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "life-sheet": {
+   "size": "1254x1254",
+   "transparent": true,
+   "prompt": "Create an image, square 1024x1024, fully transparent background. A game sprite sheet: exactly 16 separate objects in a strict grid of 4 columns and 4 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a tiny cosy house with a red heart on its roof; an open book; a leather work bag; a red apple with a green leaf. Row 2: two steaming mugs side by side; a colourful kite; a wooden hourglass with golden sand; an acoustic guitar. Row 3: a football; a brass telescope; a happy brown puppy sitting; two linked gold rings. Row 4: a wooden baby cradle; a big old brass key; a young plant in a clay pot; a thick photo album with a leather cover. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no grid lines, no watermark."
+  },
+  "life-childhood": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background about childhood: the courtyard garden of a small South Indian village house on a bright spring morning, a rope swing on a mango tree, a little red tricycle, a paper kite resting by the step, flowers and butterflies, soft hills beyond. Calm, uncluttered open grass in the lower half. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, fresh green and yellow light. No people, no text, no letters, no watermark."
+  },
+  "life-youth": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background about being young: a hill-side road looking over a bright Indian town on a clear summer day, a parked bicycle with a school bag in its basket, a football on the grass, a small school building with a bell tower, a train crossing a far bridge, big clouds and a wide blue sky. Calm, uncluttered lower half. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, fresh blue and orange light. No people, no text, no letters, no watermark."
+  },
+  "life-adult": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background about grown-up life: the veranda and front garden of a warm family home at golden sunset, glowing windows, two chairs and a small table, potted plants, shoes of different sizes in a row by the door, a bicycle by the gate, city lights far away. Calm, uncluttered lower half. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm golden and rose light. No people, no text, no letters, no watermark."
+  },
+  "life-elder": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background about old age: a peaceful garden in late autumn at blue dusk, a big old mango tree with a wooden bench and a folded blanket, the same rope swing still hanging from a branch, lanterns glowing, falling golden leaves, first stars above soft hills. Calm, uncluttered lower half. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, gentle violet and amber light, hopeful and warm, not sad. No people, no text, no letters, no watermark."
   }
  }
 }
