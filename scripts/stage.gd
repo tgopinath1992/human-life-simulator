@@ -1,6 +1,6 @@
 class_name LifeStage
 extends BTStage3D
-## The garden where this life happens, in 3D: a bear that grows up, its family and friends, and
+## The garden where this life happens, in 3D: somebody who grows up, its family and friends, and
 ## everything it has gathered. Trees follow the seasons, and the sun goes round when years pass.
 
 signal greeted
@@ -65,8 +65,8 @@ func _ground() -> void:
 		still_t("disc", Transform3D(Basis.from_scale(Vector3(p[0], 0.3, p[0])), Vector3(0.3 if p[0] < 4.0 else 0.0, p[2], 0.6 if p[0] < 4.0 else 0.0)), p[1])
 	for i in 5:
 		still_t("disc", Transform3D(Basis.from_scale(Vector3(0.42, 0.3, 0.34)), Vector3(-1.9 - 0.1 * i, 0.02, -1.1 - i * 0.32)), Color("c0b4a4"))
-	for i in 22:
-		var a := i * TAU / 22.0
+	for i in 11:
+		var a := i * TAU / 11.0
 		still("hill", Vector3(sin(a) * (24 + i % 4 * 4), -0.4, cos(a) * (24 + i % 4 * 4)), a, 5.0 + i % 3 * 2.0, (s[1] as Color).lerp(Color("6a8ac8"), 0.25 + 0.1 * (i % 3)))
 	keep()
 
@@ -150,24 +150,23 @@ func _garden(calm: float) -> void:
 		var p := Vector3(sin(a), 0, cos(a)) * 7.1
 		if p.dot(cam.basis.z) < 0.5:
 			put("fence", p, a, 1.68)
-	for i in 30:
+	for i in 10:
 		var a := i * 2.4
-		var r := 3.9 + 0.1 * i
+		var r := 4.4 + 0.22 * i
 		var p := Vector3(sin(a) * r, -0.05, cos(a) * r)
 		if p.dot(cam.basis.z) < 3.4:
 			var bare := _year * 0.5 - floorf(_year * 0.5 / 4.0) * 4.0 > 2.7
 			put("grass" if i % 3 == 0 or bare else ["flower", "flower2", "flower3", "bush"][i % 4], p, a, 0.75, Color(i, 0, 0, 0), leaf if i % 4 == 3 and not bare and i % 3 else Color.WHITE)
 	# Petals, leaves or snow come down.
-	for i in 34:
-		var u := fmod(_clock * (0.10 + 0.01 * (i % 5)) * calm + i * 0.0294, 1.0)
-		put_t("leaf", Transform3D((Basis(Vector3.UP, _clock + i) * Basis(Vector3.RIGHT, _clock * 2.0 + i)).scaled(Vector3.ONE * 1.3), Vector3(sin(i * 2.4 + u * 2.0) * (1.0 + 0.16 * i), 5.2 * (1.0 - u), cos(i * 2.4) * (1.0 + 0.16 * i) - 0.8)), Color(0, 0, 0.1, 0), leaf.lightened(0.15))
+	for i in 12:
+		var u := fmod(_clock * (0.10 + 0.01 * (i % 5)) * calm + i * 0.0833, 1.0)
+		put_t("leaf", Transform3D((Basis(Vector3.UP, _clock + i) * Basis(Vector3.RIGHT, _clock * 2.0 + i)).scaled(Vector3.ONE * 1.3), Vector3(sin(i * 2.4 + u * 2.0) * (1.0 + 0.45 * i), 5.2 * (1.0 - u), cos(i * 2.4) * (1.0 + 0.45 * i) - 0.8)), Color(0, 0, 0.1, 0), leaf.lightened(0.15))
 	put("home" if not _born.has("house") else "villa", Vector3(-2.7, 0, -3.5), 0.35, 1.25)
 	for i in 3:
 		var u := fmod(_clock * 0.3 * calm + i * 0.33, 1.0)
 		put("puff", Vector3(-3.7 + 0.3 * u, (2.95 if not _born.has("house") else 4.2) + 1.3 * u, -3.55), i, 0.35 + 0.9 * u * (1.0 - u) * 2.0)
 	if game.age < 25:
 		put("school", Vector3(2.2, 0, -5.4), -0.25, 1.15)
-	put("box", Vector3(-0.9, 0, -2.2), 0.3, 1.0)
 	put("bench", Vector3(0.75, 0, -2.35), 0.0, 1.0)
 	put("table", Vector3(2.7, 0, 1.6), 0.3, 1.0)
 	put("pond", Vector3(-4.3, 0, 1.9), 0.3, 1.15)
@@ -184,16 +183,16 @@ func _garden(calm: float) -> void:
 		put("rocker", Vector3(-0.9, 0.0, 0.2), 0.5, 1.0)
 	for i in (7 if _shown == "elder" else 0):
 		put("lantern", big + Vector3(sin(i * 0.9) * 1.5, 2.1 + 0.3 * sin(i * 2.0), cos(i * 0.9) * 1.5), 0.0, 1.3, Color(0, 0, 0.3 + 0.2 * sin(_clock * 3.0 + i), 0))
-	for i in 5:
+	for i in 2:
 		var a := _clock * 0.35 * calm + i * 0.5
 		var p := Vector3(sin(a) * 6.5, 4.6 + 0.4 * sin(_clock + i), cos(a) * 6.5)
 		if not hides(p):
 			put("bird", p, a + PI * 0.5, 1.1, Color(_clock * 6.0 + i, 0.8 * calm, 0, 0), [Color("ffffff"), Color("8ac8ff"), Color("ffd28a")][i % 3])
-	for i in 6:
+	for i in 2:
 		var a := _clock * (0.5 + 0.06 * i) * calm + i * 2.0
 		put("fly", Vector3(sin(a) * (2.0 + 0.5 * i), 0.7 + 0.4 * sin(a * 2.3), cos(a * 0.8) * 3.2), a, 1.2, Color(_clock * 9.0 + i, calm, 0.1, 0), [Color("ffc0e0"), Color("ffe08a"), Color("a8d8ff")][i % 3])
-	for i in 6:
-		var a := i * 1.05 + _clock * 0.01 * calm
+	for i in 4:
+		var a := i * 1.57 + _clock * 0.01 * calm
 		var p := Vector3(sin(a) * 19.0, 8.0 + i % 3 * 1.7, cos(a) * 19.0)
 		if not hides(p):
 			put("cloud", p, a, 2.6, Color(0, 0, 0, 0), Color("ffe4d8") if _shown == "elder" else Color.WHITE)
@@ -223,7 +222,7 @@ func _people(real: float, calm: float) -> void:
 	_next -= real
 	if _next <= 0.0:
 		_next = randf_range(5.0, 8.0)
-		# What the player plans is what the bear does.
+		# What the player plans is what the hero does.
 		var bag := []
 		for a in game.cfg.areas:
 			if game.is_open(a):

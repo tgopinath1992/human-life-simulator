@@ -1,4 +1,4 @@
-# Status: 0.3.0, small playable version
+# Status: 0.3.1, small playable version
 
 ## New in 0.2.0
 The years can pass by themselves while every decision stays yours. New: endless small goals, falling petals and leaves, a sun that crosses the sky, and a surprise to catch.

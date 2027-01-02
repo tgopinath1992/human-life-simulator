@@ -18,22 +18,22 @@
   "screenshots": [
     {
       "src": "/games/human-life-simulator/screen-desktop.jpg",
-      "alt": "A small bear in a garden with pink trees, a red house and a school",
+      "alt": "A child in a red cap in a garden with pink trees, a red house and a school",
       "kind": "desktop"
     },
     {
       "src": "/games/human-life-simulator/screen-desktop-2.jpg",
-      "alt": "An old bear with family and friends in the same garden",
+      "alt": "An old man with family and friends in the same garden",
       "kind": "desktop"
     },
     {
       "src": "/games/human-life-simulator/screen-phone.jpg",
-      "alt": "A small bear in a garden with pink trees, a red house and a school, on a phone",
+      "alt": "A child in a red cap in a garden with pink trees, a red house and a school, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/human-life-simulator/screen-phone-2.jpg",
-      "alt": "An old bear with family and friends in the same garden, on a phone",
+      "alt": "An old man with family and friends in the same garden, on a phone",
       "kind": "phone"
     }
   ],
@@ -42,7 +42,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/human-life-simulator",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -83,6 +83,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "You, your family and your friends are now people who grow up and grow old. The garden is simpler and calmer.",
     "Your life now happens in a real 3D garden. The hero grows up, family and friends come and go, the trees follow the seasons, and everything you gather finds its place.",
     "The years can pass by themselves while every decision stays yours. New: endless small goals, falling petals and leaves, a sun that crosses the sky, and a surprise to catch.",
     "First playable version, small on purpose."

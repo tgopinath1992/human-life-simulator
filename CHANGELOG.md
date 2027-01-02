@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.1 - 2027-01-02
+You, your family and your friends are now people who grow up and grow old. The garden is simpler and calmer.
+
 ## 0.3.0 - 2027-01-02
 Your life now happens in a real 3D garden. The hero grows up, family and friends come and go, the trees follow the seasons, and everything you gather finds its place.
 
