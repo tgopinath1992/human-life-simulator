@@ -4,7 +4,7 @@
   "name": "Human Life Simulator",
   "tagline": "Live one whole life, one choice at a time.",
   "description": "Live a whole life in two-year steps. Share your time, make choices in 75 small stories, and pass something on to the next life in the family.",
-  "overview": "You are four years old, and you have three small pieces of time. Give them to family, learning, health, friends or joy, and later to work, then live the next two years and see what happens: a puppy in the rain, an old guitar, a friend on a train, a house with a good tree. Your choices stay with you and open new stories years later. Every memory goes into an album. Lives end gently, between 70 and 96, with a look back at what you filled yours with, and you choose one thing to pass on to the next generation. There is no money, no score and no wrong way to live. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "You are four years old, and you have three small pieces of time. Give them to family, learning, health, friends or joy, and later to work, then live the next two years and see what happens: a puppy in the rain, an old guitar, a friend on a train, a house with a good tree. Your choices stay with you and open new stories years later. Every memory goes into an album. Lives end gently, between 70 and 96, with a look back at what you filled yours with, and you choose one thing to pass on to the next generation. There is no money, no score and no wrong way to live. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Simulation"
@@ -52,7 +52,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": false,
   "ageRange": "12+",
   "devices": [
