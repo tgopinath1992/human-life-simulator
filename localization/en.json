@@ -463,5 +463,15 @@
  "ev.quiet.0": "Enjoy it",
  "ev.quiet.0.r": "Nothing happened, and it was good.",
  "ev.quiet.1": "Spend it with others",
- "ev.quiet.1.r": "The ordinary days turned out to be the ones you kept."
+ "ev.quiet.1.r": "The ordinary days turned out to be the ones you kept.",
+ "auto.on": "Auto on",
+ "auto.off": "Auto off",
+ "auto.label": "Autopilot",
+ "speed.label": "Game speed",
+ "goal.take": "Collect",
+ "gift.got": "Lucky catch! +{n}",
+ "goal.buys": "Buy {n} upgrades",
+ "goal.moments": "Decide {n} moments",
+ "goal.years": "Live {n} years",
+ "goal.seen": "See {n} stories"
 }

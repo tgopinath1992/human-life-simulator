@@ -17,6 +17,10 @@ func _ready() -> void:
 	save_name = "human_life_simulator"
 	save_version = LifeGame.SAVE_VERSION
 	stage_share = 0.5
+	lively = true
+	gift_icon = "icons/album.webp"
+	coin_icon = "icons/hourglass.webp"
+	goal_defs = [{"stat": "moments", "step": 4, "growth": 1.25}, {"stat": "years", "step": 20, "growth": 1.2}, {"stat": "seen", "step": 6, "growth": 1.2}]
 	colors.merge({"paper": Color("f5e9df"), "card": Color("fffaf5"), "ink": Color("2f2233"), "soft": Color("6b5568"), "line": Color("e0cbbf"), "accent": Color("a63d57"), "good": Color("2c7a5a"), "night": Color("251a2e")}, true)
 	for s in ["tap", "turn", "story", "good", "end"]:
 		BT.audio.register(s, "res://audio/%s.wav" % s)
@@ -54,6 +58,44 @@ func _make_stage() -> Control:
 	view.game = game
 	return view
 
+func _worth() -> float:
+	return 0.05
+
+## A reward is a good moment for the part of life that needs it most.
+func _pay(v: float) -> void:
+	var low := _lowest()
+	if low != "":
+		game.areas[low] = minf(float(game.areas[low]) + clampf(v, 1.0, 6.0), 100.0)
+
+func _lowest() -> String:
+	var low := ""
+	for a in game.cfg.areas:
+		if game.is_open(a) and (low == "" or float(game.areas[a]) < float(game.areas[low])):
+			low = a
+	return low
+
+var _rest := 0.0
+
+## Plans the time and lets the years pass. Every decision in a story stays with the player.
+func _auto() -> void:
+	if is_busy() or game.over or game.event != "":
+		_rest = 0.0
+		return
+	if game.time_left() > 0:
+		var best := ""
+		for a in game.cfg.areas:
+			if game.is_open(a) and (best == "" or float(game.areas[a]) + 9.0 * float(game.plan.get(a, 0)) < float(game.areas[best]) + 9.0 * float(game.plan.get(best, 0))):
+				best = a
+		if best != "":
+			var left := game.time_left()
+			_move(best, true)
+			if game.time_left() < left:
+				return
+	_rest += 0.35
+	if _rest > 3.0:
+		_rest = 0.0
+		_live()
+
 func _make_hud() -> void:
 	_panel = dark_panel()
 	hud.add_child(_panel)
@@ -74,6 +116,10 @@ func _layout_hud(inset: float) -> void:
 	_panel2.position = Vector2(hud.size.x - _panel2.size.x - 14, 14 + inset)
 
 func _update() -> void:
+	var part: String = game.stage().id
+	air.kind = {"childhood": "petals", "youth": "motes", "adult": "leaves", "elder": "snow"}.get(part, "motes")
+	air.color = {"childhood": Color("ffc2d6"), "youth": Color("fff3b0"), "adult": Color("ffb25a"), "elder": Color("ffffff")}.get(part, Color.WHITE)
+	air.rays = 0.5
 	_age.text = BT.t("hud.age", {"n": game.age})
 	_stage_name.text = BT.t("stage." + game.stage().id)
 	_life.text = BT.t("hud.gen", {"n": game.life})
@@ -174,6 +220,8 @@ func _live() -> void:
 		return
 	if game.live():
 		BT.audio.play("turn")
+		game.stats.add("years", int(game.cfg.turn_years))
+		view.pass_time()
 		store()
 		_show_event()
 
@@ -190,6 +238,8 @@ func _choose(i: int) -> void:
 	var id := game.event
 	var changed := game.choose(i)
 	BT.audio.play("story")
+	game.stats.add("moments")
+	fly_coins(view.size * Vector2(0.5, 0.6), 6)
 	store()
 	open_tab(tab)
 	var parts := []

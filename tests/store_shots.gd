@@ -25,7 +25,7 @@ func _ready() -> void:
 				if c.get_meta("toast", false):
 					c.free()
 			await get_tree().create_timer(0.5).timeout
-			await RenderingServer.frame_post_draw
+			RenderingServer.force_draw(false)
 			get_viewport().get_texture().get_image().save_png("%s/screen-%s%s.png" % [out, s[0], "" if i == 0 else "-%d" % (i + 1)])
 	get_tree().quit()
 

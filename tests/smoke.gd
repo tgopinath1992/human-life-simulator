@@ -17,6 +17,29 @@ func _ready() -> void:
 	main._show_end()
 	main._ask_heirloom()
 	main.close_popup()
+	# The autopilot, a surprise, goals, and the speed.
+	main._queue.clear()
+	main.close_popup()
+	for i in 500:
+		main._process(0.1)
+		main.view._process(0.1)
+		main.air._process(0.1)
+		if i % 9 == 0 or main._overlay != null:
+			main.view.queue_redraw()
+			await get_tree().process_frame
+	ok = ok and main.game.time_left() == 0
+	main.air._gift = {}
+	main.air.bring_gift()
+	ok = ok and main.air.touch(main.air.gift_place())
+	main.goals.next()
+	main._update_strip()
+	main.set_speed(4)
+	main.set_speed(1)
+	main.auto = false
+	BT.settings.set_value("reduced_motion", true)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	BT.settings.set_value("reduced_motion", false)
 	for t in main.tabs:
 		main.open_tab(t)
 		main._update()

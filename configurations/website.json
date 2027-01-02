@@ -42,7 +42,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/human-life-simulator",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -67,6 +67,7 @@
     "Four hand-made scenes, from childhood garden to evening bench",
     "An album of every memory",
     "Heirlooms that help the next generation",
+    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
     "Saves on your device, with no login"
   ],
   "howToPlay": [
@@ -81,6 +82,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The years can pass by themselves while every decision stays yours. New: endless small goals, falling petals and leaves, a sun that crosses the sky, and a surprise to catch.",
     "First playable version, small on purpose."
   ],
   "accessibility": [
