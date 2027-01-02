@@ -3,8 +3,8 @@
   "slug": "human-life-simulator",
   "name": "Human Life Simulator",
   "tagline": "Live one whole life, one choice at a time.",
-  "description": "Live one whole life, one choice at a time. Time is the only currency, and no life is scored as better than another.",
-  "overview": "Human Life Simulator is a planned game in the Progression Universe. Each season, spend limited time on family, learning, work, health and friends. Choices open and close later ones. You climb step by step: from first steps to old age; then the next generation starts with what you passed on. What makes it different: time is the only currency, and no life is scored as better than another. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "description": "Live a whole life in two-year steps. Share your time, make choices in 75 small stories, and pass something on to the next life in the family.",
+  "overview": "You are four years old, and you have three small pieces of time. Give them to family, learning, health, friends or joy, and later to work, then live the next two years and see what happens: a puppy in the rain, an old guitar, a friend on a train, a house with a good tree. Your choices stay with you and open new stories years later. Every memory goes into an album. Lives end gently, between 70 and 96, with a look back at what you filled yours with, and you choose one thing to pass on to the next generation. There is no money, no score and no wrong way to live. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Simulation"
@@ -15,13 +15,34 @@
     "progression"
   ],
   "coverImage": "/games/human-life-simulator/card.jpg",
-  "screenshots": [],
+  "screenshots": [
+    {
+      "src": "/games/human-life-simulator/screen-desktop.jpg",
+      "alt": "A family home at sunset, with the plan for the next two years",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/human-life-simulator/screen-desktop-2.jpg",
+      "alt": "A garden at dusk in later life, with the album of memories",
+      "kind": "desktop"
+    },
+    {
+      "src": "/games/human-life-simulator/screen-phone.jpg",
+      "alt": "A family home at sunset, with the plan for the next two years, on a phone",
+      "kind": "phone"
+    },
+    {
+      "src": "/games/human-life-simulator/screen-phone-2.jpg",
+      "alt": "A garden at dusk in later life, with the album of memories, on a phone",
+      "kind": "phone"
+    }
+  ],
   "trailerUrl": null,
-  "gameUrl": null,
+  "gameUrl": "https://human-life-simulator-web.vercel.app",
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/human-life-simulator",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -31,7 +52,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "coming-soon",
+  "status": "beta",
   "forKids": false,
   "ageRange": "12+",
   "devices": [
@@ -41,15 +62,32 @@
     "Desktop"
   ],
   "features": [
-    "A whole life, season by season",
-    "Choices that open and close later ones",
-    "The next generation inherits what you pass on",
-    "No life scored as better than another"
+    "75 short stories, many opened by earlier choices",
+    "Six parts of life to balance, with no money and no score",
+    "Four hand-made scenes, from childhood garden to evening bench",
+    "An album of every memory",
+    "Heirlooms that help the next generation",
+    "Saves on your device, with no login"
   ],
   "howToPlay": [
-    "Each season, spend limited time on family, learning, work, health and friends. Choices open and close later ones.",
-    "From first steps to old age; then the next generation starts with what you passed on.",
-    "Time is the only currency, and no life is scored as better than another."
+    "Share your pieces of time between the parts of your life with + and −.",
+    "Press the button to live the next two years.",
+    "Read the story and pick what you would do.",
+    "At the end of a life, choose what to pass on."
   ],
-  "accent": "#F4A261"
+  "accent": "#F4A261",
+  "iconImage": "/games/human-life-simulator/icon.jpg",
+  "supportUrl": "https://github.com/tgopinath1992/human-life-simulator/issues/new/choose",
+  "privacyUrl": "/privacy",
+  "releaseDate": "2027-01-02",
+  "releaseNotes": [
+    "First playable version, small on purpose."
+  ],
+  "accessibility": [
+    "No time limit",
+    "Keyboard play",
+    "Less movement",
+    "High contrast",
+    "Larger text"
+  ]
 }
